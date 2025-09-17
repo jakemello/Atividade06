@@ -1,4 +1,4 @@
-# Atividade 6 - Estilização em React: Mini Loja
+# 👩🏼‍💻📚 Atividade 6 - Estilização em React: Mini Loja
 
 # 4 versões de estilização
 Pastas:
